@@ -3494,5 +3494,33 @@
       "Pending Booking Info & Hold Booking": 1,
       "Quotation": 12
     }
+  },
+  {
+    "date": "12/15/2026",
+    "dateKey": 20261215,
+    "loadedAt": "2026-12-15T10:25:06.051Z",
+    "total": 498,
+    "delivered": 36,
+    "passedRail": 14,
+    "demurrage": 2,
+    "statusCounts": {
+      "A/N": 52,
+      "Rail": 4,
+      "On Water": 218,
+      "B/L Release": 1,
+      "Quote": 4,
+      "Booked": 41,
+      "Delivered": 36,
+      "Self-Pickup": 4,
+      "Arrived at port": 35,
+      "(blank)": 8,
+      "Rail Schedule Pending & Discharged": 20,
+      "RAIL": 11,
+      "Delivery Schedule": 33,
+      "Booking": 11,
+      "Telex Released": 7,
+      "Pending Booking Info & Hold Booking": 1,
+      "Quotation": 12
+    }
   }
 ]
